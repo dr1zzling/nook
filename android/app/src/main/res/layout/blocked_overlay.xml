@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFDF5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="24dp"
+        android:background="@drawable/bg_block_card"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="26dp">
+
+        <ImageView
+            android:layout_width="76dp"
+            android:layout_height="76dp"
+            android:background="@drawable/bg_lock_circle"
+            android:contentDescription="@string/blocked_title"
+            android:padding="20dp"
+            android:src="@android:drawable/ic_lock_lock"
+            android:tint="#1B2440" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:fontFamily="@font/kanit_semibold"
+            android:text="@string/blocked_title"
+            android:textColor="#1B2440"
+            android:textSize="25sp" />
+
+        <TextView
+            android:id="@+id/blocked_app_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:fontFamily="@font/kanit_medium"
+            android:textColor="#364C84"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="@font/kanit_regular"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:text="@string/blocked_body"
+            android:textColor="#616B87"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/btn_home"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="26dp"
+            android:background="@drawable/bg_btn_primary"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="@font/kanit_medium"
+            android:gravity="center"
+            android:text="@string/blocked_back"
+            android:textColor="#FFFDF5"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/btn_allow"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_btn_secondary"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="@font/kanit_medium"
+            android:gravity="center"
+            android:text="@string/blocked_allow"
+            android:textColor="#364C84"
+            android:textSize="15sp" />
+
+    </LinearLayout>
+</FrameLayout>

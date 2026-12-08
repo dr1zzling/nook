@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nook</string>
+    <string name="accessibility_description">Nook memakai aksesibilitas untuk menahan aplikasi yang kamu pilih selama sesi fokus. Tidak ada isi layar yang dibaca atau dikirim.</string>
+    <string name="blocked_title">Aplikasi ini ditahan</string>
+    <string name="blocked_body">Kamu sedang dalam sesi fokus. Tutup aplikasi ini, atau beri jeda lima menit bila benar-benar perlu.</string>
+    <string name="blocked_back">Kembali ke Nook</string>
+    <string name="blocked_allow">Izinkan 5 menit</string>
+</resources>
